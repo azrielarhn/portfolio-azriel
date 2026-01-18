@@ -107,8 +107,8 @@ function About() {
     <Container id="about" className="scroll-mt-24 py-10">
       <SectionTitle title="About" subtitle="Who I am and how I work" />
 
-      <div className="grid gap-6 lg:grid-cols-12">
-        <Card className="lg:col-span-7">
+      <div className="grid gap-8 md:grid-cols-2 items-start">
+        <Card className="self-start">
           <CardHeader>
             <CardTitle>Working style</CardTitle>
             <CardText>
@@ -131,28 +131,51 @@ function About() {
           </div>
         </Card>
 
-        <Card className="lg:col-span-5">
-          <CardHeader>
-            <CardTitle>What you get</CardTitle>
-            <CardText>This portfolio presents my work clearly and professionally.</CardText>
-          </CardHeader>
+        <Card className="self-start">
+  <CardHeader>
+    <CardTitle>What I Do Best</CardTitle>
+    <CardText>Core strengths I deliver consistently in operations and support.</CardText>
+  </CardHeader>
 
-          <div className="px-6 pb-6 grid gap-3">
-            {[
-              'Responsive design for desktop & mobile',
-              'Clean and structured content',
-              'Fast performance (React + Vite)',
-              'Ready for GitHub Pages / Netlify / Vercel',
-            ].map((x) => (
-              <div
-                key={x}
-                className="rounded-xl border border-slate-200/70 bg-slate-900/5 p-3 text-sm text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-300"
-              >
-                {x}
-              </div>
-            ))}
-          </div>
-        </Card>
+  <div className="px-6 pb-6 grid gap-3">
+    {[
+      {
+        title: '🖥 IT Infrastructure Operations',
+        desc: 'Supporting enterprise & banking systems in 24/7 environments',
+      },
+      {
+        title: '📡 System & Network Monitoring',
+        desc: 'Proactive monitoring, incident detection, and escalation',
+      },
+      {
+        title: '🌐 Network Troubleshooting (LAN / WAN)',
+        desc: 'Ensuring stable connectivity across operational systems',
+      },
+      {
+        title: '💾 Backup & Recovery',
+        desc: 'Data protection and business continuity support',
+      },
+      {
+        title: '📋 SLA-Based Incident Handling',
+        desc: 'Working with internal teams & external vendors',
+      },
+    ].map((item) => (
+      <div
+        key={item.title}
+        className="rounded-xl border border-slate-200/70 bg-slate-900/5 p-4 dark:border-white/10 dark:bg-white/5"
+      >
+        <div className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+          {item.title}
+        </div>
+        <div className="mt-1 text-sm text-slate-700 dark:text-slate-300">
+          {item.desc}
+        </div>
+      </div>
+    ))}
+  </div>
+</Card>
+
+
       </div>
     </Container>
   )
