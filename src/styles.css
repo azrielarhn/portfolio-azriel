@@ -1,0 +1,303 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Smooth gradient background */
+body {
+  @apply bg-slate-50 text-slate-900;
+  background-image:
+    radial-gradient(
+      900px 500px at 10% 10%,
+      rgba(56, 189, 248, 0.12),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 500px at 90% 30%,
+      rgba(99, 102, 241, 0.12),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 500px at 60% 90%,
+      rgba(34, 197, 94, 0.08),
+      transparent 65%
+    );
+}
+
+/* Dark mode */
+.dark body {
+  @apply bg-slate-950 text-slate-100;
+  background-image:
+    radial-gradient(
+      900px 500px at 10% 10%,
+      rgba(56, 189, 248, 0.15),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 500px at 90% 30%,
+      rgba(99, 102, 241, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      900px 500px at 60% 90%,
+      rgba(34, 197, 94, 0.1),
+      transparent 65%
+    );
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid rgba(56, 189, 248, 0.85);
+  outline-offset: 2px;
+}
+
+/* Better tap targets on mobile */
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Card base */
+.card {
+  @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md shadow-soft;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-slate-200;
+}
+
+.link {
+  @apply text-sky-300 hover:text-sky-200 underline underline-offset-4;
+}
+
+.cert-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cert-bullet {
+  color: #22c55e;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 1px;
+}
+
+@media (max-width: 640px) {
+  .cert-item {
+    padding: 12px;
+  }
+  .cert-text {
+    font-size: 0.88rem;
+  }
+}
+
+.cert-item {
+  padding: 10px 14px; /* sebelumnya 12px 16px */
+}
+
+.cert-icon {
+  font-weight: 700;
+  line-height: 1.4;
+  margin-top: 1px;
+}
+
+/* Completed */
+.cert-done .cert-icon {
+  color: #22c55e; /* green */
+}
+
+/* In Progress */
+.cert-progress .cert-icon {
+  color: #60a5fa; /* blue */
+}
+
+/* Optional: subtle visual hint */
+.cert-progress {
+  border-style: dashed;
+}
+
+.cert-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cert-status {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+}
+
+.cert-done .cert-status {
+  color: #22c55e;
+}
+
+.cert-progress .cert-status {
+  color: #60a5fa;
+}
+
+/* Optional: premium hover smoothing */
+.premium-card {
+  transition:
+    transform 300ms ease,
+    border-color 300ms ease;
+}
+.premium-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Experience/Skills carousel - smooth touch */
+.embla,
+.embla * {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 768px) {
+  /* bikin drag terasa halus */
+  .cursor-grab {
+    touch-action: pan-y;
+  }
+}
+
+@keyframes swipeHint {
+  0% {
+    transform: translateX(0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateX(6px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 0.9;
+  }
+}
+
+.animate-swipeHint {
+  animation: swipeHint 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-swipeHint {
+    animation: none !important;
+  }
+}
+
+/* === Premium, readable in LIGHT + DARK === */
+
+/* Card base: harus kebaca di light, tetap glass di dark */
+.card {
+  /* Light */
+  @apply rounded-2xl border border-slate-200/70 bg-white/80 shadow-soft;
+  /* Dark */
+  @apply dark:border-white/10 dark:bg-white/5 dark:shadow-none;
+}
+
+/* Badge: kebaca di light, tetap soft di dark */
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs;
+  @apply border-slate-200/80 bg-slate-900/5 text-slate-700;
+  @apply dark:border-white/10 dark:bg-white/5 dark:text-slate-200;
+}
+
+/* Link: jangan pudar di light */
+.link {
+  @apply underline underline-offset-4 transition-colors;
+  @apply text-sky-700 hover:text-sky-800;
+  @apply dark:text-sky-300 dark:hover:text-sky-200;
+}
+
+/* Certifications list (karena kamu pakai class custom cert-*) */
+.cert-list {
+  @apply grid gap-3;
+}
+
+.cert-item {
+  @apply flex items-center gap-3 rounded-xl border px-4 py-3;
+  @apply border-slate-200/70 bg-slate-900/5;
+  @apply dark:border-white/10 dark:bg-white/5;
+}
+
+.cert-text {
+  @apply text-sm text-slate-700;
+  @apply dark:text-slate-200;
+}
+
+/* === Certifications: readable in LIGHT + DARK === */
+.cert-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.cert-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 12px;
+
+  /* LIGHT */
+  background: rgba(15, 23, 42, 0.04); /* slate-900/4 */
+  border: 1px solid rgba(148, 163, 184, 0.45); /* slate-400/45 */
+}
+
+.dark .cert-item {
+  /* DARK */
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cert-text {
+  font-size: 0.92rem;
+  line-height: 1.5;
+
+  /* LIGHT */
+  color: rgba(15, 23, 42, 0.85); /* slate-900 */
+}
+
+.dark .cert-text {
+  /* DARK */
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.cert-icon {
+  font-weight: 800;
+  line-height: 1.4;
+  margin-top: 1px;
+}
+
+/* Completed */
+.cert-done .cert-icon {
+  color: #16a34a;
+}
+
+/* In Progress */
+.cert-progress .cert-icon {
+  color: #2563eb;
+}
+
+.cert-progress {
+  border-style: dashed;
+}
+
+@media (max-width: 640px) {
+  .cert-item {
+    padding: 12px;
+  }
+  .cert-text {
+    font-size: 0.88rem;
+  }
+}
