@@ -12,7 +12,7 @@ export const profile = {
   },
 
   summary: [
-    'IT professional focused on building stable, secure, and well-documented systems in high-availability and 24/7 operational environments.'
+    'IT Infrastructure & System Engineer with hands-on experience supporting banking and enterprise systems in 24/7 operational environments, focusing on stability, monitoring, incident handling, and operational readiness.'
   ],
 
   tags: ['IT Infrastructure', 'System Operations', 'Windows Server', 'Networking', 'CCTV', 'Monitoring', 'Backup & Restore', 'Incident Management'],
@@ -29,7 +29,7 @@ export const profile = {
   skills: [
   {
     title: 'IT Infrastructure & System Operations',
-    desc: 'Operasional infrastruktur harian untuk memastikan sistem stabil, aman, dan siap digunakan.',
+    desc: 'Daily infrastructure operations to ensure the system is stable, secure, and ready for use.',
     items: [
       { name: 'Windows Server / Windows Client Administration', level: 'Intermediate' },
       { name: 'Linux Server (Basic Administration)', level: 'Basic' },
@@ -41,7 +41,7 @@ export const profile = {
 
   {
     title: 'Monitoring & Reliability',
-    desc: 'Monitoring operasional, respon insiden berbasis SLA, dan peningkatan stabilitas sistem.',
+    desc: 'Operational monitoring, incident response based on SLAs, and improving system stability.',
     items: [
       { name: 'System & Network Monitoring', level: 'Intermediate' },
       { name: 'Alert Handling & Prioritization (SLA-based)', level: 'Intermediate' },
@@ -53,7 +53,7 @@ export const profile = {
 
   {
     title: 'Networking & Surveillance',
-    desc: 'Dukungan jaringan dan sistem pengawasan untuk mendukung operasional dan keamanan fisik.',
+    desc: 'Network support and surveillance systems to support operations and physical security.',
     items: [
       { name: 'LAN / WAN Troubleshooting', level: 'Intermediate' },
       { name: 'Network Device Connectivity & Support', level: 'Intermediate' },
@@ -64,7 +64,7 @@ export const profile = {
 
   {
     title: 'IT Support',
-    desc: 'Dukungan teknis langsung untuk pengguna dan kesiapan perangkat operasional.',
+    desc: 'Direct technical support for users and operational device readiness.',
     items: [
       { name: 'User Support & Troubleshooting', level: 'Advanced' },
       { name: 'Device Setup & System Access Support', level: 'Advanced' },
@@ -75,7 +75,7 @@ export const profile = {
 
   {
     title: 'Tools (Operational Stack)',
-    desc: 'Tools yang digunakan untuk monitoring, dokumentasi, dan pelaporan operasional.',
+    desc: 'Tools used for monitoring, documentation, and operational reporting.',
     items: [
       { name: 'Zabbix (Monitoring)', level: 'Intermediate' },
       { name: 'Microsoft Excel (Operational Reporting)', level: 'Intermediate' },
@@ -87,7 +87,7 @@ export const profile = {
 
   {
     title: 'Scripting & Automation',
-    desc: 'Otomasi ringan untuk membantu tugas operasional harian.',
+    desc: 'Light automation to assist with daily operational tasks.',
     items: [
       { name: 'PowerShell (Basic Scripting)', level: 'Basic' },
       { name: 'Batch / Script-based Task Automation', level: 'Basic' }
@@ -96,7 +96,7 @@ export const profile = {
 
   {
     title: 'Basic Security Practices',
-    desc: 'Penerapan praktik keamanan dasar untuk mendukung lingkungan operasional yang aman.',
+    desc: 'The implementation of basic security practices to support a safe operational environment.',
     items: [
       { name: 'Access Control & Least Privilege Awareness', level: 'Intermediate' },
       { name: 'Backup Verification & Recovery Readiness', level: 'Intermediate' },
@@ -210,6 +210,5 @@ export const profile = {
     'TOEFL — Score 547',	
     'Data Science Bootcamp — Pamulang University (2023)',
     'Programming - LSP Pamulang (2023)',
-    'The Complete Artificial Intelligence - Udemy (In Progress)'
   ]
 }

@@ -76,8 +76,7 @@ function Hero() {
             <CardHeader>
               <CardTitle>Quick Pitch</CardTitle>
               <CardText>
-                I build and operate stable, secure, and maintainable IT systems, with hands-on experience across
-                infrastructure, monitoring, incident handling, and operational documentation.
+                I support and operate stable, secure, and maintainable IT systems in daily operations, with hands-on experience in monitoring, SLA-based incident handling, infrastructure readiness, and operational documentation.
               </CardText>
             </CardHeader>
 
@@ -112,20 +111,19 @@ function About() {
           <CardHeader>
             <CardTitle>Working style</CardTitle>
             <CardText>
-              I focus on building and operating reliable, secure, and well-documented systems. I prefer working with clear
-              processes, supported by checklists, SOPs, and meaningful logs.
+              I focus on building and operating reliable, secure, and well-documented systems. I prefer working with clear processes supported by SOPs, checklists, meaningful logs, and monitoring dashboards to ensure consistency and traceability in daily operations.
             </CardText>
           </CardHeader>
 
           <div className="px-6 pb-6">
             <ul className="list-disc space-y-2 pl-5 text-sm text-slate-700 dark:text-slate-300">
               <li className="list-none text-slate-600 dark:text-slate-400">My key priorities include:</li>
-              <li>Availability, performance, security, and auditability in daily operations.</li>
-              <li>Clear documentation: topology, configurations, SOPs, and runbooks.</li>
-              <li>Actionable monitoring with useful alerts and basic RCA.</li>
-              <li>Lightweight automation for routine checks and reporting.</li>
+              <li>Maintaining availability, performance, security, and auditability in daily operations.</li>
+              <li>Creating and maintaining clear documentation, including network topology, configurations, SOPs, and runbooks.</li>
+              <li>Implementing actionable monitoring with useful alerts and basic root cause analysis (RCA).</li>
+              <li>Applying lightweight automation for routine checks and operational reporting.</li>
               <li className="list-none text-slate-700 dark:text-slate-300">
-                I value consistency and accountability so systems are traceable and easy to hand over.
+                I value consistency and accountability, ensuring systems are traceable, easy to maintain, and smooth to hand over.
               </li>
             </ul>
           </div>
